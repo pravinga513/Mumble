@@ -1,3 +1,12 @@
+<!-- portfolio
+title: Mumble | Real-Time Video Calling & Chat
+category: Web application
+badge: ?? Video Rooms with Live Chat
+summary: A browser-based video calling and chat room app built with Agora RTC and Agora RTM, based on Mumble2 by Dennis Ivy, with room codes, a live participant list, in-room chat and screen sharing.
+tags: JavaScript, Agora RTC, Agora RTM, WebRTC
+link: https://github.com/pravinga513/Mumble
+linktext: View on GitHub
+-->
 # Mumble2 — Real-Time Video Calling & Chat
 
 A browser-based real-time video calling and chat room app built with Agora RTC and Agora RTM. Users create or join a room from a lobby, join a video stream, chat with everyone in the room, share their screen and manage their camera and microphone.
